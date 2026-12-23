@@ -1,0 +1,8 @@
+{
+  "name": "incognito-hardening",
+  "version": "1.0.0",
+  "description": "Find old accounts from your saved logins, secure the ones you keep, and draft and track deletion requests for the rest",
+  "author": { "name": "Daniel Cairns" },
+  "homepage": "https://tahunagroup.com/skills/incognito-hardening",
+  "license": "MIT"
+}

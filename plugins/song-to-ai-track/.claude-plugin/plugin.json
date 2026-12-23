@@ -1,0 +1,8 @@
+{
+  "name": "song-to-ai-track",
+  "version": "1.0.0",
+  "description": "Turn your own song lyrics into a clean lyric sheet, a style prompt for AI music tools and cover art prompts",
+  "author": { "name": "Daniel Cairns" },
+  "homepage": "https://tahunagroup.com/skills/song-to-ai-track",
+  "license": "MIT"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "tahuna-skills",
+  "owner": { "name": "Tāhuna Digital Group" },
+  "description": "Free skills for Claude from Tāhuna Digital Group",
+  "plugins": [
+    {
+      "name": "song-to-ai-track",
+      "source": "./plugins/song-to-ai-track",
+      "description": "Turn your own song lyrics into a clean lyric sheet, a style prompt for AI music tools and cover art prompts"
+    },
+    {
+      "name": "incognito-hardening",
+      "source": "./plugins/incognito-hardening",
+      "description": "Find old accounts from your saved logins, secure the ones you keep, and draft and track deletion requests for the rest"
+    }
+  ]
+}
